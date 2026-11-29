@@ -168,8 +168,8 @@
     },
     {
       "path": "source/index.html",
-      "bytes": 13106,
-      "sha256": "04d5d5a78b7d9b04307f5a21ec420c1d18ffa0f5838c1a7ad6b608aa3a6341fb"
+      "bytes": 13393,
+      "sha256": "686605b15afda39741c6e41e9e8c8e0399b7c3f541b9a8e6abc92b403afa7076"
     },
     {
       "path": "source/linux.html",
@@ -191,5 +191,6 @@
       "bytes": 26459,
       "sha256": "db877e86960ea884013a7ada7df4af83980057cdf883065ea8e521e98e6cea36"
     }
-  ]
+  ],
+  "googleAnalyticsMeasurementId": "G-VVHCGXXPSZ"
 }
