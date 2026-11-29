@@ -1,37 +1,12 @@
-# GPS Sync
+# GPS Control V2 website
 
-GPS Sync is the GitHub home of **GPS Time Sync 1.20**, a Windows utility that reads NMEA data from a GPS receiver and corrects the Windows system clock when the configured drift threshold is reached.
+The website in `source/` describes automatic GPS system-clock synchronization without internet or network time.
 
-The application is designed for the VK-172 USB GPS dongle, with manual COM-port selection available for other compatible NMEA receivers.
+- Windows x64 and x86 installers include the runtime and three manuals as DOCX and PDF. The Windows service supports unattended synchronization using the interval and threshold saved in the app.
+- Linux x64 includes automatic clock setting, verification, configurable timing, replay and permission setup. Ubuntu Desktop 24.04 LTS is the first target, with field testing and usage in progress. Full RHEL qualification remains pending.
 
-## Website
+The publication address is https://gpssync.github.io/. The three current packages and six guide PDFs are included in the website source; checksums are in `source/downloads/SHA256SUMS.txt`. Previous download URLs remain available.
 
-The prepared GitHub Pages source is in [`source`](source/):
+Serve `source/` with a local static HTTP server to preview the complete website. The Pages workflow is manual-only; pushing a branch does not publish the site. See [PUBLISHING.md](PUBLISHING.md) for deployment steps and verification.
 
-- `index.html` — home page
-- `download.html` — download and installation page
-- `styles.css` — shared responsive styling
-
-The intended public address is `https://gpssync.github.io`. GitHub requires the owning user or organization to be named `gpssync` and the repository to be named `gpssync.github.io` for that exact address.
-
-## Local preview
-
-Serve the `source` directory with any local static web server, then open `index.html`. All site assets are local; the preview requires no internet connection.
-
-## Publishing safety
-
-The Pages workflow is manual-only. Pushing the repository does not trigger a deployment. Publication requires a deliberate run of the **Publish gpssync GitHub Pages** workflow after GitHub Pages is configured.
-
-## Application notes
-
-- Windows desktop application
-- Version 1.20
-- Typical receiver speed: 9600 baud
-- Supports UTC or local-time synchronization
-- Requires administrator rights to change the Windows system clock
-- Includes optional NMEA and time-change logging
-
-## License
-
-Use and distribution are governed by [`EULA.txt`](EULA.txt). The license permits non-commercial use, copying, modification, and distribution subject to its terms.
-
+Use and distribution remain governed by [EULA.txt](EULA.txt).

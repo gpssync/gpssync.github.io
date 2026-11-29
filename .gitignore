@@ -30,3 +30,6 @@ Thumbs.db
 .DS_Store
 *.tmp
 *.bak
+
+!source/downloads/GPSControl-2.0.3-win-x64-Setup.exe
+!source/downloads/GPSControl-2.0.3-win-x86-Setup.exe
