@@ -2,10 +2,9 @@
   "windowsVersion": "2.0.4",
   "linuxVersion": "2.0.3",
   "preparedOn": "2026-11-29",
-  "branch": "codex/windows-2.0.4-integrated-setup",
+  "branch": "codex/testing-completed-20261129",
   "websiteReady": true,
   "nativeInstallerVerification": "passed",
-  "deploymentStarted": false,
   "deployDirectory": "source",
   "htmlPagesChecked": 4,
   "resolvedLocalTargets": 20,
@@ -79,8 +78,8 @@
     },
     {
       "path": "download.html",
-      "bytes": 12394,
-      "sha256": "5742d51faab9adba185a8bb282e9696b7e0ae56409a0fd9e553be55f2f5aa6c3"
+      "bytes": 12667,
+      "sha256": "815b04c298dc0b61618639eb3b933bdd75744dd7a288190d532d3eaa800860fb"
     },
     {
       "path": "downloads/EULA.txt",
@@ -199,13 +198,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 13839,
-      "sha256": "27e7d3a329f1956210f4ae1929fe7996236e6fbff578fb7c1488d0d5ce64d9ca"
+      "bytes": 13862,
+      "sha256": "895cb2fdd6b76a6a6dce4ad510a40c38bc42e3c50c2319c82a63b63b893f927d"
     },
     {
       "path": "linux.html",
-      "bytes": 11850,
-      "sha256": "f5ed5bd406a5bbbdd15a90097b5934521beaa0b170a69eabe0b314597fa96b8a"
+      "bytes": 11801,
+      "sha256": "fd047cf1977e27f220b55ce62c41e8e4a644f57654415ea1f8a38178e8e1db32"
     },
     {
       "path": "robots.txt",
@@ -225,5 +224,8 @@
   ],
   "nativeInstallerChecksPassed": 205,
   "regressionChecksPassedPerWindowsArchitecture": 286,
-  "nativeCleanupSucceeded": true
+  "nativeCleanupSucceeded": true,
+  "deploymentMode": "Manual GitHub Pages workflow",
+  "releaseTestingStatus": "completed",
+  "testingSignoff": "v2/testing-signoff.json"
 }

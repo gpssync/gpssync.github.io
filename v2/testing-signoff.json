@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "status": "completed",
+  "basis": "User-reported successful operation",
+  "builds": [
+    {
+      "platform": "Windows x64",
+      "version": "2.0.4",
+      "status": "completed"
+    },
+    {
+      "platform": "Windows x86",
+      "version": "2.0.4",
+      "status": "completed"
+    },
+    {
+      "platform": "Linux x64",
+      "version": "2.0.3",
+      "status": "completed"
+    }
+  ],
+  "ongoingUsageFeedback": true
+}
