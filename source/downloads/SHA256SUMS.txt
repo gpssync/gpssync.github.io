@@ -1,3 +1,5 @@
 98965e46dedaad8ea921aeaf48dda76e22a46032ca892b0b021c188d58658298  GPSControl-2.0.3-win-x64-Setup.exe
 d2346adba5a67f591cfaaea110d86caa6e449ae6cfcd5c54a0414b53e60f26a9  GPSControl-2.0.3-win-x86-Setup.exe
 757b6bc815c46d0ed1769e184972b532419f2b170cdc2780713cf1ca5fa73580  GPSControl-2.0.3-linux-x64.tar.gz
+2c5ca0db9b0be6026670723bb5a07b19fb87aadc9b6321083deeacdf02acf3dc  GPSControl-2.0.4-win-x64-Setup.exe
+5135b776e739c12a28ed3b6b876746161865f22e36debc79d882aa108eeef135  GPSControl-2.0.4-win-x86-Setup.exe

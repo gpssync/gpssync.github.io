@@ -7,3 +7,7 @@
 *.txt text eol=lf
 *.sha256 text eol=lf
 /source/.nojekyll text eol=lf
+
+# Preserve delivery hashes and exact source resource bytes.
+/source/** -text
+/v2/** -text

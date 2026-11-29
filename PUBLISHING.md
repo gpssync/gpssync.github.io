@@ -1,24 +1,13 @@
-# GPS Control V2 publication preparation
+# GPS Control V2 publication
 
-Prepared branch: `codex/v2-website-publication`.
+The primary repository is https://github.com/gpssync/gpssync.github.io and its mirror is https://github.com/tmartindub/gpssync. GitHub Pages deploys only `source/` at https://gpssync.github.io/ through the manual **Publish gpssync GitHub Pages** workflow. A branch push alone does not deploy the website.
 
-Primary repository: https://github.com/gpssync/gpssync.github.io
+The current upgrade is Windows 2.0.4 for x64 and x86, with integrated service installation, startup, permissions, clock-source configuration, upgrade, repair and removal. Linux remains 2.0.3. Current Windows source and guides are under `v2/windows/`; the Delphi 1.x source at the repository root is retained.
 
-Mirror: https://github.com/tmartindub/gpssync
+Before publication, verify both Windows regression suites, native installer acceptance and cleanup, the included EULA and third-party notices, all six platform guide PDFs and every package checksum. Each package contains its three platform guides in DOCX and PDF. Record the exact package bytes and source revision used by the acceptance run. Preserve previous download and guide URLs.
 
-The GitHub Pages workflow deploys only `source/` and has only a `workflow_dispatch` trigger. Uploading this branch does not change the live website. The live site remains at https://gpssync.github.io/ until a deployment is deliberately started.
+Review the prepared branch and `PUBLICATION-READY.json`. Fast-forward `main` without overwriting intervening remote work, then push it to both repositories. Publish the Windows release assets to both repositories using that same commit. Run `pages.yml` for the primary repository's `main`, wait for success, and verify the live Home, Linux and Download pages, package bytes and guide hashes. The home page must retain Google Analytics ID `G-VVHCGXXPSZ` exactly once.
 
-## Prepared content
+Keep a rollback branch for the prior live commit. To revert a deployment, restore its website tree in a new commit, synchronize both repositories and run the Pages workflow again. Do not rewrite published history.
 
-The branch includes the approved V2 home page and Linux support panel, Linux information, downloads, screenshots, the original world-and-satellites graphic, translation support and six guide PDFs. All three version 2.0.3 packages are in `source/downloads/`; `SHA256SUMS.txt` records their checksums. Each package also includes all three platform manuals in DOCX and PDF.
-
-Production metadata includes canonical URLs and a sitemap entry for Linux. The existing Google verification file, robots policy, `.nojekyll` and previous download URLs are preserved. The fallback page uses root-relative navigation and assets.
-
-## Final deployment
-
-1. Review the prepared branch and verify `source/downloads/SHA256SUMS.txt` against the three packages.
-2. Merge the prepared branch into the primary repository's current `main`, resolving any intervening changes without overwriting remote work. Keep the mirror synchronized.
-3. Run **Publish gpssync GitHub Pages** (`pages.yml`) manually for `main` in the primary repository.
-4. Wait for the deployment to succeed, then verify HTTPS, Home, Linux, Download, all package and guide links, translation and narrow-screen layout at https://gpssync.github.io/.
-
-No deployment is started by these preparation steps. The application field-testing and qualification statements on the website remain applicable.
+Platform qualification and physical-receiver acceptance remain as stated on the website and in the guides. Installer acceptance without a connected receiver verifies setup and service operation; it does not demonstrate satellite-driven clock accuracy.

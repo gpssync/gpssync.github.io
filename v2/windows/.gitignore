@@ -1,0 +1,8 @@
+/.build-tools/
+/.vs/
+**/obj/
+*.user
+/bin/*
+!/bin/.gitkeep
+/export/*
+!/export/.gitkeep

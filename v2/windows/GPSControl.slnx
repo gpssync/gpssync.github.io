@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/GPSControl/GPSControl.csproj" />
+  <Project Path="tests/GPSControl.Tests/GPSControl.Tests.csproj" />
+</Solution>

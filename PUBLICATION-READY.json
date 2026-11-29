@@ -1,23 +1,24 @@
 {
-  "version": "2.0.3",
+  "windowsVersion": "2.0.4",
+  "linuxVersion": "2.0.3",
   "preparedOn": "2026-11-29",
-  "branch": "codex/v2-website-publication",
+  "branch": "codex/windows-2.0.4-integrated-setup",
   "websiteReady": true,
+  "nativeInstallerVerification": "passed",
   "deploymentStarted": false,
   "deployDirectory": "source",
   "htmlPagesChecked": 4,
-  "resolvedLocalTargets": 19,
-  "guidePdfCopiesVerified": 6,
+  "resolvedLocalTargets": 20,
   "packages": [
     {
-      "file": "GPSControl-2.0.3-win-x64-Setup.exe",
-      "bytes": 57989268,
-      "sha256": "98965e46dedaad8ea921aeaf48dda76e22a46032ca892b0b021c188d58658298"
+      "file": "GPSControl-2.0.4-win-x64-Setup.exe",
+      "bytes": 36192556,
+      "sha256": "2c5ca0db9b0be6026670723bb5a07b19fb87aadc9b6321083deeacdf02acf3dc"
     },
     {
-      "file": "GPSControl-2.0.3-win-x86-Setup.exe",
-      "bytes": 55026036,
-      "sha256": "d2346adba5a67f591cfaaea110d86caa6e449ae6cfcd5c54a0414b53e60f26a9"
+      "file": "GPSControl-2.0.4-win-x86-Setup.exe",
+      "bytes": 33289178,
+      "sha256": "5135b776e739c12a28ed3b6b876746161865f22e36debc79d882aa108eeef135"
     },
     {
       "file": "GPSControl-2.0.3-linux-x64.tar.gz",
@@ -25,172 +26,204 @@
       "sha256": "757b6bc815c46d0ed1769e184972b532419f2b170cdc2780713cf1ca5fa73580"
     }
   ],
-  "sourceFiles": [
+  "files": [
     {
-      "path": "source/.nojekyll",
+      "path": ".nojekyll",
       "bytes": 1,
       "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
     },
     {
-      "path": "source/404.html",
+      "path": "404.html",
       "bytes": 1331,
       "sha256": "131b455ddfd16ceef986d9dae286ba4804f621896baaf2870355b73165886c82"
     },
     {
-      "path": "source/assets/gps-control.ico",
+      "path": "assets/gps-control.ico",
       "bytes": 180486,
       "sha256": "6bb7e2d55c7f3370827eeb81689ab5a8d45ffe0f80cb701a0b49d2bda4ce21dd"
     },
     {
-      "path": "source/assets/gps-time-sync-window.png",
+      "path": "assets/gps-time-sync-window.png",
       "bytes": 52426,
       "sha256": "a20c9936c3b5aa2b4966038f156eec34a66fef6506a448d73f0bc25c6307b83e"
     },
     {
-      "path": "source/assets/gps-time-sync-window2.png",
+      "path": "assets/gps-time-sync-window2.png",
       "bytes": 121728,
       "sha256": "acc185c012dcb9729263287d133cd2eb5723daede5f63c2dc314a7b76bee5ed3"
     },
     {
-      "path": "source/assets/gps.ico",
+      "path": "assets/gps.ico",
       "bytes": 203223,
       "sha256": "c8f9d204d704e5f5d47f743bc2a080f5a3270ad031bba605cce528217b38589e"
     },
     {
-      "path": "source/assets/linux-automatic.png",
+      "path": "assets/linux-automatic.png",
       "bytes": 81204,
       "sha256": "4ae04ef698d9330dfda5021e87745ea518fca8b46045d3b98de2c962ee58dd17"
     },
     {
-      "path": "source/assets/Satellites.png",
+      "path": "assets/Satellites.png",
       "bytes": 276293,
       "sha256": "c84989993555e81566e38750e44c75d5fc01bc0d9e64f2fcc0cf207dc5417747"
     },
     {
-      "path": "source/assets/translation-selector.js",
+      "path": "assets/translation-selector.js",
       "bytes": 3992,
       "sha256": "4f3977b8e3a6a652c52bb2092e336dc3dc9fc38863510f1f998cd2d0fb05740e"
     },
     {
-      "path": "source/assets/windows-automatic.png",
-      "bytes": 33809,
-      "sha256": "758e59d6de06be0483a38d4ab6815885526b48b077f55b2541b7ff54a3fab4cc"
+      "path": "assets/windows-automatic.png",
+      "bytes": 33951,
+      "sha256": "bd54cd8d11b913bd48f2e014d520ec2b7274629ee68681648069745ee348a7cf"
     },
     {
-      "path": "source/download.html",
-      "bytes": 12011,
-      "sha256": "0f615bb043cee3e349d1750b7c676a2f702d6e5fbdb09f213dbca64be837525d"
+      "path": "download.html",
+      "bytes": 12394,
+      "sha256": "5742d51faab9adba185a8bb282e9696b7e0ae56409a0fd9e553be55f2f5aa6c3"
     },
     {
-      "path": "source/downloads/EULA.txt",
+      "path": "downloads/EULA.txt",
       "bytes": 2815,
       "sha256": "5abb03f00f339a1ffbaca36f3d137022275189321b967e6fc793bb9604cbb49b"
     },
     {
-      "path": "source/downloads/GPS-Time-Sync-Engineering-Guide.pdf",
+      "path": "downloads/GPS-Time-Sync-Engineering-Guide.pdf",
       "bytes": 287517,
       "sha256": "5e9409ab702e0903790d1c8e83b74f968f31f9e6d46172beb0e08086ca5c33a4"
     },
     {
-      "path": "source/downloads/GPS-Time-Sync-Quick-Start-Guide.pdf",
+      "path": "downloads/GPS-Time-Sync-Quick-Start-Guide.pdf",
       "bytes": 702872,
       "sha256": "b8aef2718f8f4329920e6dc2e2962e986c459a4c09b8f564508c46f21e3f228f"
     },
     {
-      "path": "source/downloads/GPS-Time-Sync-User-Guide.pdf",
+      "path": "downloads/GPS-Time-Sync-User-Guide.pdf",
       "bytes": 371240,
       "sha256": "72f3207b4618d217284dc6230bbbd598be0b72ae60b12c45d456212f65bd25fe"
     },
     {
-      "path": "source/downloads/GPSControl-2.0.3-linux-x64.tar.gz",
+      "path": "downloads/GPSControl-2.0.3-linux-x64.tar.gz",
       "bytes": 44005264,
       "sha256": "757b6bc815c46d0ed1769e184972b532419f2b170cdc2780713cf1ca5fa73580"
     },
     {
-      "path": "source/downloads/GPSControl-2.0.3-linux-x64.tar.gz.sha256",
+      "path": "downloads/GPSControl-2.0.3-linux-x64.tar.gz.sha256",
       "bytes": 100,
       "sha256": "8488aa1a62388a66aca79b50b0bcce1fc34b2335a7d763513e3cd7277f1a42eb"
     },
     {
-      "path": "source/downloads/GPSControl-2.0.3-win-x64-Setup.exe",
+      "path": "downloads/GPSControl-2.0.3-win-x64-Setup.exe",
       "bytes": 57989268,
       "sha256": "98965e46dedaad8ea921aeaf48dda76e22a46032ca892b0b021c188d58658298"
     },
     {
-      "path": "source/downloads/GPSControl-2.0.3-win-x86-Setup.exe",
+      "path": "downloads/GPSControl-2.0.3-win-x86-Setup.exe",
       "bytes": 55026036,
       "sha256": "d2346adba5a67f591cfaaea110d86caa6e449ae6cfcd5c54a0414b53e60f26a9"
     },
     {
-      "path": "source/downloads/GPSTimeSyncSetup.exe",
+      "path": "downloads/GPSControl-2.0.4-win-x64-Setup.exe",
+      "bytes": 36192556,
+      "sha256": "2c5ca0db9b0be6026670723bb5a07b19fb87aadc9b6321083deeacdf02acf3dc"
+    },
+    {
+      "path": "downloads/GPSControl-2.0.4-win-x86-Setup.exe",
+      "bytes": 33289178,
+      "sha256": "5135b776e739c12a28ed3b6b876746161865f22e36debc79d882aa108eeef135"
+    },
+    {
+      "path": "downloads/GPSTimeSyncSetup.exe",
       "bytes": 4316873,
       "sha256": "6b359453b8934abb9e241fc4def8b2012f91f3995452692e5c106a5b672d0577"
     },
     {
-      "path": "source/downloads/SHA256SUMS.txt",
-      "bytes": 302,
-      "sha256": "90f4f2d835205eb50845f9f79b36e6cfd939a9350e92d4d159ebf9b9cfd437b9"
+      "path": "downloads/SHA256SUMS.txt",
+      "bytes": 504,
+      "sha256": "6068b0926c332ae83f90f76fd5facc821d98cb56a1b6e0a143a4ba092bea005c"
     },
     {
-      "path": "source/googled7b46486c107c0d4.html",
+      "path": "EULA-Windows-2.0.4.txt",
+      "bytes": 3474,
+      "sha256": "39c1bac156391c24965a23725cd91a9a637deb0f2e90459c2c5a955840783ff9"
+    },
+    {
+      "path": "googled7b46486c107c0d4.html",
       "bytes": 53,
       "sha256": "4c1b89ac50d2af2fcfbec091d9bf1c2ca997f19f2bdb7b2bb3d3815cfcd8b337"
     },
     {
-      "path": "source/guides/linux/GPS-Control-2.0.3-Linux-Engineering-Guide.pdf",
+      "path": "guides/linux/GPS-Control-2.0.3-Linux-Engineering-Guide.pdf",
       "bytes": 174965,
       "sha256": "80f5c6ff75862037417630fc8b1858996de9cea84c553cac8f30cb29ccce7a63"
     },
     {
-      "path": "source/guides/linux/GPS-Control-2.0.3-Linux-Quick-Start-Guide.pdf",
+      "path": "guides/linux/GPS-Control-2.0.3-Linux-Quick-Start-Guide.pdf",
       "bytes": 179472,
       "sha256": "8250675a6df17ca435a47bfb3644f2d6b1ddb863812956efd13d3171793ad006"
     },
     {
-      "path": "source/guides/linux/GPS-Control-2.0.3-Linux-User-Guide.pdf",
+      "path": "guides/linux/GPS-Control-2.0.3-Linux-User-Guide.pdf",
       "bytes": 236237,
       "sha256": "b245df177baa3a1c570c68b2c9990025b564da0e58fd88a1c7ac01e9af4df9c1"
     },
     {
-      "path": "source/guides/windows/GPS-Control-2.0.3-Engineering-Guide.pdf",
+      "path": "guides/windows/GPS-Control-2.0.3-Engineering-Guide.pdf",
       "bytes": 185649,
       "sha256": "ddb2c5cbbd7f70711647ef82d0a96cc44f6089fe71145e4458fb3d1b17849f41"
     },
     {
-      "path": "source/guides/windows/GPS-Control-2.0.3-Quick-Start-Guide.pdf",
+      "path": "guides/windows/GPS-Control-2.0.3-Quick-Start-Guide.pdf",
       "bytes": 148807,
       "sha256": "c76934d95b15a0b520c947d31d9b06ac2ad58ea66c7d65c32ff7e34079f9ac28"
     },
     {
-      "path": "source/guides/windows/GPS-Control-2.0.3-User-Guide.pdf",
+      "path": "guides/windows/GPS-Control-2.0.3-User-Guide.pdf",
       "bytes": 207737,
       "sha256": "4d657c2ff11eb6937ed2b17ea9779734c70676c5d3f761223d3c87805722925e"
     },
     {
-      "path": "source/index.html",
-      "bytes": 13393,
-      "sha256": "686605b15afda39741c6e41e9e8c8e0399b7c3f541b9a8e6abc92b403afa7076"
+      "path": "guides/windows/GPS-Control-2.0.4-Engineering-Guide.pdf",
+      "bytes": 191870,
+      "sha256": "6dcbf2d85b9d8c1093e35dfedba44ba28ff02f7c07fce6629d29a75ba67f730e"
     },
     {
-      "path": "source/linux.html",
-      "bytes": 11794,
-      "sha256": "2154eeec1f7ab48e62e08e10094905f86f623d9e80f1611aad3dde2e3ca5d650"
+      "path": "guides/windows/GPS-Control-2.0.4-Quick-Start-Guide.pdf",
+      "bytes": 139531,
+      "sha256": "e458ac558984e6f9ddbb941cea28c87d4f4afb0a5b7114e40b7b8caa532131e2"
     },
     {
-      "path": "source/robots.txt",
+      "path": "guides/windows/GPS-Control-2.0.4-User-Guide.pdf",
+      "bytes": 201970,
+      "sha256": "7af570ef20bf096994cff2c9d4150bbc4ada219eab57ad419a1a4cf4c94f3166"
+    },
+    {
+      "path": "index.html",
+      "bytes": 13839,
+      "sha256": "27e7d3a329f1956210f4ae1929fe7996236e6fbff578fb7c1488d0d5ce64d9ca"
+    },
+    {
+      "path": "linux.html",
+      "bytes": 11850,
+      "sha256": "f5ed5bd406a5bbbdd15a90097b5934521beaa0b170a69eabe0b314597fa96b8a"
+    },
+    {
+      "path": "robots.txt",
       "bytes": 71,
       "sha256": "0bb5998d92fc9c6ae48efd7bfd37488619f3cc759533f3aaa6c6a799ed648b04"
     },
     {
-      "path": "source/sitemap.xml",
+      "path": "sitemap.xml",
       "bytes": 373,
       "sha256": "9564f23fc5bfcbce760a26843e87393652719189ed71d23af1274d37bbe500ce"
     },
     {
-      "path": "source/styles.css",
+      "path": "styles.css",
       "bytes": 26459,
       "sha256": "db877e86960ea884013a7ada7df4af83980057cdf883065ea8e521e98e6cea36"
     }
   ],
-  "googleAnalyticsMeasurementId": "G-VVHCGXXPSZ"
+  "nativeInstallerChecksPassed": 205,
+  "regressionChecksPassedPerWindowsArchitecture": 286,
+  "nativeCleanupSucceeded": true
 }

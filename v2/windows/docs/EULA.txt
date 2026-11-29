@@ -1,0 +1,41 @@
+GPS Control V2 End User License Agreement
+Version 2.0.4
+Last updated November 29, 2026
+
+Please read this agreement before installing or using GPS Control V2. By accepting it, you agree to these terms. If you do not agree, cancel installation and do not use the software.
+
+1. Free personal and business use
+
+The GPS Control copyright holders grant you a worldwide, royalty-free, non-exclusive license to install and use GPS Control V2 on any number of computers for personal and business purposes. No software license fee is required for either use.
+
+2. Copies and redistribution
+
+You may make copies for your use and backups. You may redistribute complete, unmodified copies without charging a fee for the software itself, provided that this agreement and all copyright, attribution and third-party notices remain included. Selling the software itself or charging a software license fee requires separate permission from the copyright holders.
+
+3. Modifications and attribution
+
+Where source code is provided, you may modify it. Retain the original copyright and license notices, clearly identify your modifications, and distribute modified versions under these same terms. Do not represent a modified version as an unchanged official GPS Control release. This agreement does not transfer ownership of the software or grant rights to third-party trademarks.
+
+4. Third-party components
+
+Third-party components remain subject to their own applicable licenses and notices. Their terms govern those components where they differ from this agreement. This agreement does not remove rights granted by those licenses.
+
+5. System clock operation
+
+GPS Control can adjust the computer's system clock automatically using GPS receiver time. You are responsible for choosing the appropriate time source, arranging suitable equipment and permissions, and assessing the effect of clock changes on other applications. Receiver, USB, serial and scheduling delays can affect timing. The software does not provide a guarantee of a particular accuracy or uninterrupted satellite reception.
+
+6. No warranty
+
+To the extent permitted by applicable law, the software is provided as is and as available, without express or implied warranties, including warranties of merchantability, fitness for a particular purpose or non-infringement. You use the software at your own risk. No provision of this agreement excludes a warranty or other right that applicable law does not permit to be excluded.
+
+7. Limitation of liability
+
+To the extent permitted by applicable law, the copyright holders and contributors are not liable for loss or damage arising from installation or use of the software, including loss of data, interruption of business, inaccurate time, or direct, indirect, incidental or consequential damages. This limitation applies only to the extent allowed by applicable law.
+
+8. Compliance and termination
+
+Use, modification and distribution must comply with applicable law and this agreement. If you breach these terms, the license ends and you must stop using and distributing the software until the breach is remedied or separate permission is obtained. Rights that cannot legally be restricted remain unaffected.
+
+9. Entire software license
+
+This agreement describes the permission granted for GPS Control V2, subject to the third-party component terms described above. It does not require a subscription, an internet connection for GPS timing, or payment for personal or business use.

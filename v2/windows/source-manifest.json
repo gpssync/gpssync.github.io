@@ -1,0 +1,335 @@
+{
+  "formatVersion": 1,
+  "product": "GPS Control V2 Windows",
+  "version": "2.0.4",
+  "preparedAtUtc": "2026-11-29T18:03:04.359661+00:00",
+  "scope": "Current Windows source, tests, build tools, icons, synthetic sample, license and current guides. Build outputs, internal validation records and Git history are excluded.",
+  "originalProjectFiles": 46,
+  "adaptations": [
+    "README.md and docs/README.md use repository-relative public documentation links."
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 86,
+      "sha256": "b981001e70c2fba979b11601b77e991738a676774ff52853fb83f833f83bd855",
+      "sourceSha256": "b981001e70c2fba979b11601b77e991738a676774ff52853fb83f833f83bd855",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "Directory.Build.props",
+      "bytes": 280,
+      "sha256": "12172f4441a061ba80c426fa1f40145dcd2e35f88d86db3aa65c7b3a9e68f9ac",
+      "sourceSha256": "12172f4441a061ba80c426fa1f40145dcd2e35f88d86db3aa65c7b3a9e68f9ac",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "GPSControl.slnx",
+      "bytes": 145,
+      "sha256": "745cf3448c6797a5485bff0ada98ff82103e0c7366ce8f6a69b36c70e9dcc790",
+      "sourceSha256": "745cf3448c6797a5485bff0ada98ff82103e0c7366ce8f6a69b36c70e9dcc790",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 8024,
+      "sha256": "8b375f2d032738b97b22b45e8570c6d015268919c9e2761057093266e9076d59",
+      "sourceSha256": "bcf58bafb51fe2410806f356d8aa01eb48704d18ee53b6d17405cad7a973c592",
+      "adaptedForRepository": true
+    },
+    {
+      "path": "docs/EULA.txt",
+      "bytes": 3474,
+      "sha256": "39c1bac156391c24965a23725cd91a9a637deb0f2e90459c2c5a955840783ff9",
+      "sourceSha256": "39c1bac156391c24965a23725cd91a9a637deb0f2e90459c2c5a955840783ff9",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 2662,
+      "sha256": "1563f01df68a212c21de8655ef6387dfcd3d1bb40350b091e6587077e0b84c17",
+      "sourceSha256": "6049911003c2a84a61d7a262f076bde83de0f8260c28dfe97757ee26c49fa74d",
+      "adaptedForRepository": true
+    },
+    {
+      "path": "docs/guides/GPS-Control-2.0.4-Engineering-Guide.docx",
+      "bytes": 34757,
+      "sha256": "b4e53a197dc8fd7f1360a5d342e242cbd7803fc00672272f3105ef1f9f3fc0c6",
+      "sourceSha256": "b4e53a197dc8fd7f1360a5d342e242cbd7803fc00672272f3105ef1f9f3fc0c6",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "docs/guides/GPS-Control-2.0.4-Quick-Start-Guide.docx",
+      "bytes": 56112,
+      "sha256": "4ef49c4f97de3f60584e088e0dc0a02349a07013aa76422e53d3f34b70f11533",
+      "sourceSha256": "4ef49c4f97de3f60584e088e0dc0a02349a07013aa76422e53d3f34b70f11533",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "docs/guides/GPS-Control-2.0.4-User-Guide.docx",
+      "bytes": 61199,
+      "sha256": "739d2884cf6840887a87429af5eada63a6c518987b712500e38ea8b85399e6a7",
+      "sourceSha256": "739d2884cf6840887a87429af5eada63a6c518987b712500e38ea8b85399e6a7",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "docs/pdf/GPS-Control-2.0.4-Engineering-Guide.pdf",
+      "bytes": 191870,
+      "sha256": "6dcbf2d85b9d8c1093e35dfedba44ba28ff02f7c07fce6629d29a75ba67f730e",
+      "sourceSha256": "6dcbf2d85b9d8c1093e35dfedba44ba28ff02f7c07fce6629d29a75ba67f730e",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "docs/pdf/GPS-Control-2.0.4-Quick-Start-Guide.pdf",
+      "bytes": 139531,
+      "sha256": "e458ac558984e6f9ddbb941cea28c87d4f4afb0a5b7114e40b7b8caa532131e2",
+      "sourceSha256": "e458ac558984e6f9ddbb941cea28c87d4f4afb0a5b7114e40b7b8caa532131e2",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "docs/pdf/GPS-Control-2.0.4-User-Guide.pdf",
+      "bytes": 201970,
+      "sha256": "7af570ef20bf096994cff2c9d4150bbc4ada219eab57ad419a1a4cf4c94f3166",
+      "sourceSha256": "7af570ef20bf096994cff2c9d4150bbc4ada219eab57ad419a1a4cf4c94f3166",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "images and icons/GPSControl.ico",
+      "bytes": 180486,
+      "sha256": "6bb7e2d55c7f3370827eeb81689ab5a8d45ffe0f80cb701a0b49d2bda4ce21dd",
+      "sourceSha256": "6bb7e2d55c7f3370827eeb81689ab5a8d45ffe0f80cb701a0b49d2bda4ce21dd",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "images and icons/screenshots/windows-automatic.png",
+      "bytes": 33951,
+      "sha256": "bd54cd8d11b913bd48f2e014d520ec2b7274629ee68681648069745ee348a7cf",
+      "sourceSha256": "bd54cd8d11b913bd48f2e014d520ec2b7274629ee68681648069745ee348a7cf",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "images and icons/screenshots/windows-service-settings.png",
+      "bytes": 34773,
+      "sha256": "a9d748a7ed7065235fd68cb1daba86d2b8dc5b3368ced4db61f23521cd96ccf8",
+      "sourceSha256": "a9d748a7ed7065235fd68cb1daba86d2b8dc5b3368ced4db61f23521cd96ccf8",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "samples/synthetic-vk172.nmea",
+      "bytes": 420,
+      "sha256": "713955d6dcf6f12daa448eae8b5aa4a1e1ba6bcb274b5eaeae6ef8854bfdd2f7",
+      "sourceSha256": "713955d6dcf6f12daa448eae8b5aa4a1e1ba6bcb274b5eaeae6ef8854bfdd2f7",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/ClockCorrectionAudit.cs",
+      "bytes": 974,
+      "sha256": "740e17d65e4fb9e4c67e02cf4e5e86c2fcc042721231e49d96c5ea5c63ad7844",
+      "sourceSha256": "740e17d65e4fb9e4c67e02cf4e5e86c2fcc042721231e49d96c5ea5c63ad7844",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/ClockCorrectionPolicy.cs",
+      "bytes": 6985,
+      "sha256": "97d58fcc55461a9b5fb703098e9ef1329824f45074abeaf858dfc195c65d96c9",
+      "sourceSha256": "97d58fcc55461a9b5fb703098e9ef1329824f45074abeaf858dfc195c65d96c9",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/ClockCorrectionSession.cs",
+      "bytes": 6762,
+      "sha256": "750386bb0ef52cc9a3deed3de16dda91fa51e1941575b5c28e8677a94871fa72",
+      "sourceSha256": "750386bb0ef52cc9a3deed3de16dda91fa51e1941575b5c28e8677a94871fa72",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/DesktopInstance.cs",
+      "bytes": 3434,
+      "sha256": "564e42838373de0e239b7dd5e3465218887d2ecfa4024a1d7c80914b956748b0",
+      "sourceSha256": "564e42838373de0e239b7dd5e3465218887d2ecfa4024a1d7c80914b956748b0",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/GPSControl.csproj",
+      "bytes": 1522,
+      "sha256": "aad5636c4f383b37c57c22a0272fa0d797a428acb9cabde557a3dee76553b591",
+      "sourceSha256": "aad5636c4f383b37c57c22a0272fa0d797a428acb9cabde557a3dee76553b591",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/GpsServiceStatus.cs",
+      "bytes": 6230,
+      "sha256": "13d1c3e6d50a83cd6d503459f8d7855f2d8c33b7916537ceb5a7d43bb1ed896d",
+      "sourceSha256": "13d1c3e6d50a83cd6d503459f8d7855f2d8c33b7916537ceb5a7d43bb1ed896d",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/GpsWindowsService.cs",
+      "bytes": 5527,
+      "sha256": "a8244ef554b56427a99a35874be82f85012e0e79aa8d5276f8bb22565b0dc060",
+      "sourceSha256": "a8244ef554b56427a99a35874be82f85012e0e79aa8d5276f8bb22565b0dc060",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/InstallerService.cs",
+      "bytes": 21030,
+      "sha256": "a737e929821ef85d64fc6a214f9d4942492a66541f33915fb34398913633acbe",
+      "sourceSha256": "a737e929821ef85d64fc6a214f9d4942492a66541f33915fb34398913633acbe",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/MonitorForm.Designer.cs",
+      "bytes": 20829,
+      "sha256": "ca117783639f2590bf33d74c0d086d4bf5a8580d100fc62b92528a078a47cc46",
+      "sourceSha256": "ca117783639f2590bf33d74c0d086d4bf5a8580d100fc62b92528a078a47cc46",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/MonitorForm.cs",
+      "bytes": 16057,
+      "sha256": "a9bd348a61af29646988fe3ad4a34f682f1d679afd13505cd429fabc0978d046",
+      "sourceSha256": "a9bd348a61af29646988fe3ad4a34f682f1d679afd13505cd429fabc0978d046",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/MonitorForm.resx",
+      "bytes": 608,
+      "sha256": "c630c3477b28679beec18b986fe5a088b1b382622712d930c2c4e21794e80f09",
+      "sourceSha256": "c630c3477b28679beec18b986fe5a088b1b382622712d930c2c4e21794e80f09",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/MonitorSettings.cs",
+      "bytes": 3601,
+      "sha256": "5455f3f59c7ca8a5dd66698b83acdfb1a37c35065c5064f3a5deb87df15b64e3",
+      "sourceSha256": "5455f3f59c7ca8a5dd66698b83acdfb1a37c35065c5064f3a5deb87df15b64e3",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/NmeaMonitor.cs",
+      "bytes": 8344,
+      "sha256": "8d9ced616ba6cbd627040944bf33bbb160799656fdfabc1e6885613258cb6df4",
+      "sourceSha256": "8d9ced616ba6cbd627040944bf33bbb160799656fdfabc1e6885613258cb6df4",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/Program.cs",
+      "bytes": 7598,
+      "sha256": "544e75f3301b17cca97747a14f059022d5cb30d266800c92efd4376b493624ac",
+      "sourceSha256": "544e75f3301b17cca97747a14f059022d5cb30d266800c92efd4376b493624ac",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/ReceiverMonitor.cs",
+      "bytes": 14837,
+      "sha256": "4d24fba0ab933614f2ea5ab9ef9852e712471e439a778c6f77a7b6139dec25ee",
+      "sourceSha256": "4d24fba0ab933614f2ea5ab9ef9852e712471e439a778c6f77a7b6139dec25ee",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/SerialReceivers.cs",
+      "bytes": 4304,
+      "sha256": "1778edaa71ad57ced1773c2675a3efef6be44164f3af6f6847373a4aa9fe9c1a",
+      "sourceSha256": "1778edaa71ad57ced1773c2675a3efef6be44164f3af6f6847373a4aa9fe9c1a",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/ServiceClockPermission.cs",
+      "bytes": 3737,
+      "sha256": "65a438208065aca0107372a2bd38bd8ccb92a11e64a2e07f4f88141121362fef",
+      "sourceSha256": "65a438208065aca0107372a2bd38bd8ccb92a11e64a2e07f4f88141121362fef",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/WindowsClock.cs",
+      "bytes": 3003,
+      "sha256": "7547530d7300633e8174fd0e666dc5c98f0d503fb0994c05514646ede939ddc0",
+      "sourceSha256": "7547530d7300633e8174fd0e666dc5c98f0d503fb0994c05514646ede939ddc0",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/WindowsTimeAuthority.cs",
+      "bytes": 14330,
+      "sha256": "c32c62ff5921319e6e96a97ffa94ea60f470851531cf51205881c07f33a4d9ac",
+      "sourceSha256": "c32c62ff5921319e6e96a97ffa94ea60f470851531cf51205881c07f33a4d9ac",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "src/GPSControl/app.manifest",
+      "bytes": 608,
+      "sha256": "0ed9f1a8ebca8398fb55ee84235276bbe47a6b8f3b39c00adca9cc6216cebef6",
+      "sourceSha256": "0ed9f1a8ebca8398fb55ee84235276bbe47a6b8f3b39c00adca9cc6216cebef6",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tests/GPSControl.Tests/ClockCorrectionSimulation.cs",
+      "bytes": 25031,
+      "sha256": "4465a2bad1ab659e77c821df043c735a666e09f4ee6ebdbcba80a3773a8fe93b",
+      "sourceSha256": "4465a2bad1ab659e77c821df043c735a666e09f4ee6ebdbcba80a3773a8fe93b",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tests/GPSControl.Tests/GPSControl.Tests.csproj",
+      "bytes": 262,
+      "sha256": "db4860a1242f79b05d08ac825d23f4f84ccd0d41b04229cad121c7aed0a2774f",
+      "sourceSha256": "db4860a1242f79b05d08ac825d23f4f84ccd0d41b04229cad121c7aed0a2774f",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tests/GPSControl.Tests/InstallerTests.cs",
+      "bytes": 5182,
+      "sha256": "38a0b0817edbcce1f2bf7b25490fe5e9a5f1f29ca6d739e34ef8391b8d101853",
+      "sourceSha256": "38a0b0817edbcce1f2bf7b25490fe5e9a5f1f29ca6d739e34ef8391b8d101853",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tests/GPSControl.Tests/Program.cs",
+      "bytes": 23751,
+      "sha256": "21111e433cfbbf95cdfde31befc7a25df80f571fddf52c2699ba475a1275fac0",
+      "sourceSha256": "21111e433cfbbf95cdfde31befc7a25df80f571fddf52c2699ba475a1275fac0",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tests/GPSControl.Tests/ResponsivenessTests.cs",
+      "bytes": 18553,
+      "sha256": "3818ed20435f7afd8c2b8eedd50d1b30be8e9c3a1954e04be0ce841c2ad27dfd",
+      "sourceSha256": "3818ed20435f7afd8c2b8eedd50d1b30be8e9c3a1954e04be0ce841c2ad27dfd",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tests/GPSControl.Tests/ServicePreferencesTests.cs",
+      "bytes": 19256,
+      "sha256": "bb1883f9d01a862489a90da9f9c78e9da8d19fbb33915f3d0d67a75a3add0391",
+      "sourceSha256": "bb1883f9d01a862489a90da9f9c78e9da8d19fbb33915f3d0d67a75a3add0391",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tools/GPSControl.iss",
+      "bytes": 7747,
+      "sha256": "72c808954f68aacfda274f4123b897083aff5489a438cc2f99d65b2b592e1247",
+      "sourceSha256": "72c808954f68aacfda274f4123b897083aff5489a438cc2f99d65b2b592e1247",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tools/Manage-GPSControlService.ps1",
+      "bytes": 23102,
+      "sha256": "022cdb658cb656e59638489a9512620546cb29a0b658bac34c4821df224da147",
+      "sourceSha256": "022cdb658cb656e59638489a9512620546cb29a0b658bac34c4821df224da147",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tools/Test-IntegratedSetup.ps1",
+      "bytes": 34058,
+      "sha256": "d00c5f300ff183d7514caf635163a49af504b29bf89c3d8ae748f194431bfbdf",
+      "sourceSha256": "d00c5f300ff183d7514caf635163a49af504b29bf89c3d8ae748f194431bfbdf",
+      "adaptedForRepository": false
+    },
+    {
+      "path": "tools/build-package.ps1",
+      "bytes": 9398,
+      "sha256": "15c374ee58d40363bab8b45b608540a85dada0f320a87b3ded55615ebe310683",
+      "sourceSha256": "15c374ee58d40363bab8b45b608540a85dada0f320a87b3ded55615ebe310683",
+      "adaptedForRepository": false
+    }
+  ]
+}
