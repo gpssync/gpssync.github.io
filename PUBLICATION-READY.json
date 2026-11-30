@@ -2,7 +2,7 @@
   "windowsVersion": "2.0.4",
   "linuxVersion": "2.0.3",
   "preparedOn": "2026-11-29",
-  "branch": "codex/testing-completed-20261129",
+  "branch": "codex/home-source-notice-20261129",
   "websiteReady": true,
   "nativeInstallerVerification": "passed",
   "deployDirectory": "source",
@@ -198,8 +198,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 13862,
-      "sha256": "895cb2fdd6b76a6a6dce4ad510a40c38bc42e3c50c2319c82a63b63b893f927d"
+      "bytes": 14316,
+      "sha256": "148a4ec7c41ffa839d521bd00cc713a29ab10b23158a0edb359e7186f89d71a3"
     },
     {
       "path": "linux.html",
@@ -218,8 +218,8 @@
     },
     {
       "path": "styles.css",
-      "bytes": 26459,
-      "sha256": "db877e86960ea884013a7ada7df4af83980057cdf883065ea8e521e98e6cea36"
+      "bytes": 26689,
+      "sha256": "100e24f4c6160bb918c98cb6493394d2f36d16e7a00acaec31dab8c37b5ccea1"
     }
   ],
   "nativeInstallerChecksPassed": 205,
