@@ -2,7 +2,7 @@
   "windowsVersion": "2.0.4",
   "linuxVersion": "2.0.3",
   "preparedOn": "2026-11-29",
-  "branch": "codex/revise-home-source-notice-20261129",
+  "branch": "codex/adjust-source-notice-bolding-20261129",
   "websiteReady": true,
   "nativeInstallerVerification": "passed",
   "deployDirectory": "source",
@@ -203,8 +203,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 14474,
-      "sha256": "f8cba4fcea561e4a734c525b583ae467dd97751a5d57d25bf7da33b357aeb3e6"
+      "bytes": 14500,
+      "sha256": "a94893fbcaa4afde09333971610a8edaa614ab9e6fee0ef4cb34934353a52de9"
     },
     {
       "path": "linux.html",
