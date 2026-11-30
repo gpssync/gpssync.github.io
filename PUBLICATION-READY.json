@@ -2,12 +2,12 @@
   "windowsVersion": "2.0.4",
   "linuxVersion": "2.0.3",
   "preparedOn": "2026-11-29",
-  "branch": "codex/home-source-notice-20261129",
+  "branch": "codex/revise-home-source-notice-20261129",
   "websiteReady": true,
   "nativeInstallerVerification": "passed",
   "deployDirectory": "source",
   "htmlPagesChecked": 4,
-  "resolvedLocalTargets": 20,
+  "resolvedLocalTargets": 21,
   "packages": [
     {
       "file": "GPSControl-2.0.4-win-x64-Setup.exe",
@@ -78,8 +78,8 @@
     },
     {
       "path": "download.html",
-      "bytes": 12667,
-      "sha256": "815b04c298dc0b61618639eb3b933bdd75744dd7a288190d532d3eaa800860fb"
+      "bytes": 13188,
+      "sha256": "8d3ecda1bc1f1b6b0904439cd257b9073decfe089128101afaf3320f048ce3c4"
     },
     {
       "path": "downloads/EULA.txt",
@@ -120,6 +120,11 @@
       "path": "downloads/GPSControl-2.0.3-win-x86-Setup.exe",
       "bytes": 55026036,
       "sha256": "d2346adba5a67f591cfaaea110d86caa6e449ae6cfcd5c54a0414b53e60f26a9"
+    },
+    {
+      "path": "downloads/GPSControl-2.0.4-Windows-Source.zip",
+      "bytes": 724182,
+      "sha256": "6178a770c5e2d7f40e591d530038f25044b33be5a4f1131675adbadf18c5d617"
     },
     {
       "path": "downloads/GPSControl-2.0.4-win-x64-Setup.exe",
@@ -198,8 +203,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 14316,
-      "sha256": "148a4ec7c41ffa839d521bd00cc713a29ab10b23158a0edb359e7186f89d71a3"
+      "bytes": 14474,
+      "sha256": "f8cba4fcea561e4a734c525b583ae467dd97751a5d57d25bf7da33b357aeb3e6"
     },
     {
       "path": "linux.html",
@@ -218,8 +223,8 @@
     },
     {
       "path": "styles.css",
-      "bytes": 26689,
-      "sha256": "100e24f4c6160bb918c98cb6493394d2f36d16e7a00acaec31dab8c37b5ccea1"
+      "bytes": 26701,
+      "sha256": "a325166e22c9a05f879e1cecac59e8e13eb23e2cf68b1eeb4fd9f3dcdd54db53"
     }
   ],
   "nativeInstallerChecksPassed": 205,
